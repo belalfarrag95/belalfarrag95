@@ -1,138 +1,266 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1F44,100:123B7A&height=220&section=header&text=Belal%20Farrag&fontSize=54&fontColor=F2C811&animation=fadeIn&fontAlignY=36&desc=Data%20Analyst%20%7C%20Power%20BI%20Developer&descSize=21&descAlignY=57&descColor=FFFFFF" alt="Belal Farrag — Data Analyst and Power BI Developer" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2600&pause=900&color=F2C811&center=true&vCenter=true&width=760&lines=Turning+data+into+decisions;Arabic+RTL+Power+BI+dashboards;Power+BI+%7C+DAX+%7C+SQL+%7C+Excel;Teaching+data+in+Arabic+with+DataWithBelal" alt="Turning data into decisions" />
-
-<br/>
-
 <a href="https://belalfarrag95.github.io/">
-  <img src="https://img.shields.io/badge/🌐_Portfolio-Visit_My_Work-0A1F44?style=for-the-badge" alt="Portfolio" />
+  <img src="assets/hero.svg" alt="Belal Farrag — Data Analyst and Power BI Developer. Turning data into decisions." width="100%" />
 </a>
-<a href="https://www.linkedin.com/in/belal-farrag-b976b01a4">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://www.youtube.com/@DataWithBelal">
-  <img src="https://img.shields.io/badge/YouTube-DataWithBelal-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube — DataWithBelal" />
-</a>
-<a href="https://wa.me/966563020230">
-  <img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
-</a>
+
+<br/><br/>
+
+<a href="https://belalfarrag95.github.io/"><img src="https://img.shields.io/badge/🌐_PORTFOLIO-belalfarrag95.github.io-F2C811?style=for-the-badge&labelColor=0A1F44" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/belal-farrag-b976b01a4"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.youtube.com/@DataWithBelal"><img src="https://img.shields.io/badge/YouTube-DataWithBelal-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+<a href="https://www.tiktok.com/@belalfarrag8"><img src="https://img.shields.io/badge/TikTok-@belalfarrag8-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
+<a href="https://www.instagram.com/belal_farrag/"><img src="https://img.shields.io/badge/Instagram-@belal__farrag-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://wa.me/966563020230"><img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
 
 <br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=belalfarrag95&label=PROFILE+VIEWS&color=0A1F44&style=flat" alt="Profile views" />
 <img src="https://img.shields.io/github/followers/belalfarrag95?label=Followers&style=flat&color=F2C811&labelColor=0A1F44" alt="GitHub followers" />
-<img src="https://img.shields.io/badge/📍_Makkah-Saudi_Arabia-0A1F44?style=flat" alt="Based in Makkah, Saudi Arabia" />
-<img src="https://img.shields.io/badge/Open_to-Data_Analyst_%26_BI_Roles-1B7F4D?style=flat" alt="Open to Data Analyst and BI roles" />
+<img src="https://img.shields.io/badge/📍_Makkah-Saudi_Arabia-0A1F44?style=flat" alt="Makkah, Saudi Arabia" />
+<img src="https://img.shields.io/badge/🟢_Open_to-Data_Analyst_%26_BI_Roles-1B7F4D?style=flat" alt="Open to Data Analyst and BI roles" />
 
 </div>
 
 ---
 
-## 👋 About Me
+<table>
+<tr>
+<td width="210" align="center" valign="top">
+<br/>
+<img src="assets/portrait.png" width="180" alt="Belal Farrag" />
+<br/><br/>
+<b>Belal Farrag</b><br/>
+<sub>بلال فراج</sub>
+</td>
+<td valign="top">
 
-I'm **Belal Farrag**, a Data Analyst and Power BI Developer based in **Makkah, Saudi Arabia**, with **3+ years in data analytics and Power BI**. I build interactive dashboards and KPI reporting systems that turn raw, messy data into clear decisions — with a specialty in **Arabic RTL dashboards** for Saudi and Gulf organizations.
+## 👋 محلّل بيانات جاهز يضيف قيمة من أول أسبوع
 
-I currently work as a **Data Analyst at BTC** and as a **Data Analyst Consultant at Alfurat Company**. Beyond client and employer work, I teach data analysis in Arabic through **DataWithBelal** — free books, a YouTube course, and practical examples for the Arab data community.
+I'm a **Data Analyst & Power BI Developer** based in **Makkah, Saudi Arabia**, with **3+ years in data analytics and Power BI**. I build interactive dashboards and KPI reporting systems that turn raw, messy data into clear decisions — with a specialty in **Arabic RTL dashboards** for Saudi and Gulf organizations.
 
-```yaml
-role:        Data Analyst & Power BI Developer
-location:    Makkah, Saudi Arabia 🇸🇦
-core_stack:  [Power BI, DAX, Power Query, SQL Server, MySQL, Advanced Excel]
-also_use:    [Python for data cleaning & EDA, Pandas, Seaborn]
-specialty:   Arabic RTL dashboards · KPI systems · Data modeling (Star Schema)
-teaching:    DataWithBelal — Arabic Power BI / Excel / SQL education
-open_to:     Full-time Data Analyst / BI roles · Freelance dashboard projects
-```
+- 🏢 **Data Analyst at BTC** · Data Analyst Consultant at **Alfurat Company**
+- 📊 Core: **Power BI · DAX · Power Query · SQL Server · MySQL · Advanced Excel**
+- 🧩 Data modeling with **Star Schema**, KPI design, cleaning & automation
+- 🐍 Python for data cleaning & EDA (Pandas · Seaborn)
+- 🎓 I teach data in Arabic through **DataWithBelal** — free books & a YouTube course
+- 🎯 Open to **full-time Data Analyst / BI roles** (Saudi · UAE · remote) and **freelance dashboard projects**
 
----
+</td>
+</tr>
+</table>
 
-## 💼 What I Do
+<div align="center">
 
-| | Service | What you get |
-|---|---|---|
-| 📊 | **Power BI Dashboards** | Interactive executive & operational dashboards, Arabic RTL or English, with drill-downs and custom HTML/CSS visuals |
-| 🎯 | **KPI Design & Tracking** | KPI frameworks, scorecards, and performance monitoring tied to real business targets |
-| 🧹 | **Data Cleaning & Automation** | Power Query pipelines that clean, validate, and refresh messy source data automatically |
-| 🗄️ | **SQL Reporting** | Business queries, segmentation, churn and revenue analysis on SQL Server & MySQL |
-| 📈 | **Excel Analytics** | Advanced Excel dashboards, PivotTables, and automated reporting workbooks |
-| 🎓 | **Arabic Data Education** | Free books and video lessons that make Power BI, Excel, and SQL accessible in Arabic |
+| **25** projects | **69.4M** contract value | **307** compliance criteria | **54,966** patient records | **56K** orders · **$24.91M** |
+|:---:|:---:|:---:|:---:|:---:|
+| tracked in one dashboard | under live monitoring | in one executive view | analyzed end-to-end | with time-intelligence DAX |
+
+</div>
 
 ---
 
 ## 🚀 Featured Projects
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-| **25** projects tracked | **69.4M** contract value | **307** compliance criteria | **54,966** patient records | **56K** orders · **$24.91M** |
-|:---:|:---:|:---:|:---:|:---:|
-| Projects & Contracts | Projects & Contracts | Health Holding | Healthcare Analytics | Bike Sales |
+<a href="https://github.com/belalfarrag95/projects-contracts-tracking-powerbi-dashboard"><img src="assets/project-contracts.jpg" width="100%" alt="Projects and Contracts Tracking Dashboard" /></a>
 
-</div>
+### 📋 [Projects & Contracts Tracking](https://github.com/belalfarrag95/projects-contracts-tracking-powerbi-dashboard)
 
-| Project | What it shows | Stack |
-|---|---|---|
-| 📋 [**Projects & Contracts Tracking Dashboard**](https://github.com/belalfarrag95/projects-contracts-tracking-powerbi-dashboard) | Arabic RTL dashboard tracking **25 projects** and **69.4M** in contract value — deadlines, financial drill-down, custom HTML/CSS landing page | Power BI · DAX |
-| 🩺 [**Health Holding Compliance Dashboard**](https://github.com/belalfarrag95/health-holding-compliance-powerbi-dashboard) | Executive compliance dashboard across **307 criteria** and tracer scopes, with a dark glassmorphic UI | Power BI · DAX |
-| 🟢 [**Nour Down Performance Dashboard**](https://github.com/belalfarrag95/nor-down-performance-powerbi-dashboard) | Strategic & operational performance system for Nour Down Association — quarterly scorecards and department KPIs | Power BI · DAX |
-| 📊 [**HR Analytics Dashboard**](https://github.com/belalfarrag95/hr-analytics-powerbi-dashboard) | **311 employees**, **33.44% attrition** — Star Schema model, compensation equity, and hand-built HTML/CSS visuals | Power BI · DAX |
-| 🏥 [**Healthcare Analytics Dashboard**](https://github.com/belalfarrag95/healthcare-analytics-powerbi-dashboard) | 5-page dashboard over **54,966 patient records** — clinical outcomes, billing, and demographics | Power BI · DAX |
-| 🚴 [**Bike Sales Analytics Dashboard**](https://github.com/belalfarrag95/-Bike-Sales-Analytics-Dashboard) | **56K orders** and **$24.91M revenue** — time-intelligence DAX and interactive category drill-down | Power BI · DAX |
+Arabic RTL dashboard tracking **25 projects** and **69.4M** in contract value — deadlines, financial drill-down, custom HTML/CSS landing page.
+
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" /> <img src="https://img.shields.io/badge/DAX-0A1F44?style=flat-square" alt="DAX" /> <img src="https://img.shields.io/badge/Arabic_RTL-1B7F4D?style=flat-square" alt="Arabic RTL" />
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/belalfarrag95/health-holding-compliance-powerbi-dashboard"><img src="assets/project-health-holding.jpg" width="100%" alt="Health Holding Compliance Dashboard" /></a>
+
+### 🩺 [Health Holding Compliance](https://github.com/belalfarrag95/health-holding-compliance-powerbi-dashboard)
+
+Executive compliance dashboard across **307 criteria** and tracer scopes, with a dark glassmorphic UI built for leadership reviews.
+
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" /> <img src="https://img.shields.io/badge/DAX-0A1F44?style=flat-square" alt="DAX" /> <img src="https://img.shields.io/badge/Executive_UI-123B7A?style=flat-square" alt="Executive UI" />
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/belalfarrag95/nor-down-performance-powerbi-dashboard"><img src="assets/project-nour-down.jpg" width="100%" alt="Nour Down Performance Dashboard" /></a>
+
+### 🟢 [Nour Down Performance](https://github.com/belalfarrag95/nor-down-performance-powerbi-dashboard)
+
+Strategic & operational performance system for Nour Down Association — **quarterly scorecards** and department KPIs in one place.
+
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" /> <img src="https://img.shields.io/badge/KPI_Scorecards-0A1F44?style=flat-square" alt="KPI Scorecards" />
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/belalfarrag95/hr-analytics-powerbi-dashboard"><img src="assets/project-hr.jpg" width="100%" alt="HR Analytics Dashboard" /></a>
+
+### 📊 [HR Analytics Dashboard](https://github.com/belalfarrag95/hr-analytics-powerbi-dashboard)
+
+**311 employees**, **33.44% attrition** — Star Schema model, compensation equity, and hand-built HTML/CSS visuals.
+
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" /> <img src="https://img.shields.io/badge/Star_Schema-0A1F44?style=flat-square" alt="Star Schema" />
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/belalfarrag95/healthcare-analytics-powerbi-dashboard"><img src="assets/project-healthcare.jpg" width="100%" alt="Healthcare Analytics Dashboard" /></a>
+
+### 🏥 [Healthcare Analytics](https://github.com/belalfarrag95/healthcare-analytics-powerbi-dashboard)
+
+5-page dashboard over **54,966 patient records** — clinical outcomes, billing performance, and patient demographics.
+
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" /> <img src="https://img.shields.io/badge/Power_Query-0A1F44?style=flat-square" alt="Power Query" />
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/belalfarrag95/-Bike-Sales-Analytics-Dashboard"><img src="assets/project-bike-sales.jpg" width="100%" alt="Bike Sales Analytics Dashboard" /></a>
+
+### 🚴 [Bike Sales Analytics](https://github.com/belalfarrag95/-Bike-Sales-Analytics-Dashboard)
+
+**56K orders** and **$24.91M revenue** — time-intelligence DAX measures and interactive category drill-down.
+
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" /> <img src="https://img.shields.io/badge/Time_Intelligence-0A1F44?style=flat-square" alt="Time Intelligence" />
+
+</td>
+</tr>
+</table>
 
 <details>
-<summary><b>📂 More projects</b> — telecom, sports, film, Python & SQL</summary>
+<summary><b>📂 More projects</b> — telecom · sports · film · Python · SQL</summary>
 
 <br/>
 
 | Project | What it shows | Stack |
 |---|---|---|
-| 📡 [Telecom Egypt WE Customer Analytics](https://github.com/belalfarrag95/Telecom-Egypt-WE-Customer-Analytics-PowerBI) | 1,000 customers — **EGP 5.67M revenue**, **10.7% churn**, satisfaction analysis | Power BI · DAX |
+| 📡 [Telecom Egypt WE Customer Analytics](https://github.com/belalfarrag95/Telecom-Egypt-WE-Customer-Analytics-PowerBI) | 1,000 customers — **EGP 5.67M revenue**, **10.7% churn**, satisfaction | Power BI · DAX |
 | 🏅 [Olympics Medal Analytics](https://github.com/belalfarrag95/Olympics-Medal-Analytics-PowerBI) | **32,590 medals** across **139 countries**, 1900–2008 | Power BI · DAX |
-| 🎬 [IMDb Top 250 Movies Analysis](https://github.com/belalfarrag95/IMDb-Top250-Movies-Analysis-PowerBI) | Web-scraped data + BI dashboard on the greatest 250 films ever made | Python · Power BI |
-| 🐍 [Sales Data Analysis](https://github.com/belalfarrag95/Sales-Data-Analysis-Python) | EDA across reps, regions, products, and payment methods | Python · Pandas · Seaborn |
+| 🎬 [IMDb Top 250 Movies Analysis](https://github.com/belalfarrag95/IMDb-Top250-Movies-Analysis-PowerBI) | Web-scraped data + BI dashboard on the greatest 250 films | Python · Power BI |
+| 🐍 [Sales Data Analysis](https://github.com/belalfarrag95/Sales-Data-Analysis-Python) | EDA across reps, regions, products & payment methods | Python · Pandas · Seaborn |
 | 🗄️ [Sakila DVD Rental SQL Analysis](https://github.com/belalfarrag95/Sakila-DVD-Rental-SQL-Analysis) | **20+ business queries** — revenue, churn, segmentation, window functions | MySQL |
 
 </details>
 
 <div align="center">
 
-**👉 See everything — projects, services, books, and channels — in one place:**
+<br/>
 
-<a href="https://belalfarrag95.github.io/">
-  <img src="https://img.shields.io/badge/🌐_belalfarrag95.github.io-Explore_the_Portfolio-F2C811?style=for-the-badge&labelColor=0A1F44" alt="Explore the portfolio" />
-</a>
+<a href="https://belalfarrag95.github.io/"><img src="https://img.shields.io/badge/🌐_EXPLORE_THE_FULL_PORTFOLIO-Projects_·_Services_·_Books_·_Channels-F2C811?style=for-the-badge&labelColor=0A1F44" alt="Explore the full portfolio" /></a>
 
 </div>
 
 ---
 
-## 🎓 DataWithBelal — Learning Data in Arabic
+## 💼 What I Do — داشبورد يليق بشغلك… من غير تعقيد
 
-I believe great data education should be available in Arabic, for free. Through **DataWithBelal** I publish practical lessons and reference books on Power BI, Excel, and SQL.
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### 📊 Power BI Dashboards
+Interactive executive & operational dashboards, **Arabic RTL or English**, with drill-downs and custom HTML/CSS visuals.
+
+</td>
+<td width="33%" valign="top">
+
+### 🎯 KPI Design & Tracking
+KPI frameworks, **scorecards**, and performance monitoring tied to real business targets — not vanity metrics.
+
+</td>
+<td width="33%" valign="top">
+
+### 🧹 Cleaning & Automation
+**Power Query pipelines** that clean, validate, and refresh messy source data automatically, every time.
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+### 🗄️ SQL Reporting
+Business queries, segmentation, churn and revenue analysis on **SQL Server & MySQL**.
+
+</td>
+<td width="33%" valign="top">
+
+### 📈 Excel Analytics
+Advanced Excel dashboards, PivotTables, and **automated reporting workbooks** your team can actually use.
+
+</td>
+<td width="33%" valign="top">
+
+### 🎓 Arabic Data Education
+Free books and video lessons that make **Power BI, Excel, and SQL** accessible in Arabic.
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🎓 DataWithBelal — تعلّم تحليل البيانات بالعربي
+
+Great data education should be available in Arabic, for free. Through **DataWithBelal** I publish practical lessons and reference books on Power BI, Excel, and SQL.
 
 <div align="center">
 
-<a href="https://www.youtube.com/@DataWithBelal">
-  <img src="https://img.shields.io/badge/▶️_YouTube-@DataWithBelal-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="DataWithBelal on YouTube" />
-</a>
-<a href="https://www.tiktok.com/@belalfarrag8">
-  <img src="https://img.shields.io/badge/TikTok-@belalfarrag8-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" />
-</a>
-<a href="https://www.instagram.com/belal_farrag/">
-  <img src="https://img.shields.io/badge/Instagram-@belal__farrag-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-</a>
+<a href="https://www.youtube.com/@DataWithBelal"><img src="https://img.shields.io/badge/▶️_YouTube-@DataWithBelal-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+<a href="https://www.tiktok.com/@belalfarrag8"><img src="https://img.shields.io/badge/TikTok-@belalfarrag8-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
+<a href="https://www.instagram.com/belal_farrag/"><img src="https://img.shields.io/badge/Instagram-@belal__farrag-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 
 </div>
 
 <br/>
 
-| 📚 Free Arabic Books | Pages | |
-|---|:---:|---|
-| **Power BI + Power Query — الأساسيات** | 74 | [📖 Read](https://belalfarrag95.github.io/books/Power-BI-Power-Query-Belal-Farrag.pdf) |
-| **DAX Mastery** | 31 | [📖 Read](https://belalfarrag95.github.io/books/DAX-Mastery-Belal-Farrag.pdf) |
-| **Dashboard Design** | 32 | [📖 Read](https://belalfarrag95.github.io/books/Power-BI-Dashboard-Design-Belal-Farrag.pdf) |
-| **Data Modeling** | 18 | [📖 Read](https://belalfarrag95.github.io/books/Data-Modeling-Power-BI-Belal-Farrag.pdf) |
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+
+### 📘 Power BI + Power Query
+**الأساسيات** · 74 pages
+
+<a href="https://belalfarrag95.github.io/books/Power-BI-Power-Query-Belal-Farrag.pdf"><img src="https://img.shields.io/badge/📖_Read_the_Book-Free-0A1F44?style=for-the-badge" alt="Read Power BI and Power Query book" /></a>
+
+</td>
+<td width="50%" align="center" valign="top">
+
+### 📙 DAX Mastery
+**إتقان لغة DAX** · 31 pages
+
+<a href="https://belalfarrag95.github.io/books/DAX-Mastery-Belal-Farrag.pdf"><img src="https://img.shields.io/badge/📖_Read_the_Book-Free-0A1F44?style=for-the-badge" alt="Read DAX Mastery book" /></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+
+### 📗 Dashboard Design
+**تصميم الداشبورد** · 32 pages
+
+<a href="https://belalfarrag95.github.io/books/Power-BI-Dashboard-Design-Belal-Farrag.pdf"><img src="https://img.shields.io/badge/📖_Read_the_Book-Free-0A1F44?style=for-the-badge" alt="Read Dashboard Design book" /></a>
+
+</td>
+<td width="50%" align="center" valign="top">
+
+### 📕 Data Modeling
+**نمذجة البيانات** · 18 pages
+
+<a href="https://belalfarrag95.github.io/books/Data-Modeling-Power-BI-Belal-Farrag.pdf"><img src="https://img.shields.io/badge/📖_Read_the_Book-Free-0A1F44?style=for-the-badge" alt="Read Data Modeling book" /></a>
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -144,7 +272,7 @@ I believe great data education should be available in Arabic, for free. Through 
 <img src="https://img.shields.io/badge/DAX-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="DAX" />
 <img src="https://img.shields.io/badge/Power_Query-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power Query" />
 <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel" />
-<img src="https://img.shields.io/badge/Star_Schema-0A1F44?style=for-the-badge" alt="Star Schema data modeling" />
+<img src="https://img.shields.io/badge/Star_Schema-0A1F44?style=for-the-badge" alt="Star Schema" />
 
 **Data & Querying**
 
@@ -178,12 +306,24 @@ I believe great data education should be available in Arabic, for free. Through 
 
 ## 🎓 Certifications & Education
 
-- 🎓 **Google Data Analytics Professional Certificate** — Coursera
-- 🎓 **IBM Data Analyst Professional Certificate**
+<table>
+<tr>
+<td width="50%" valign="top">
+
+- 🎓 **Google Data Analytics** Professional Certificate — Coursera
+- 🎓 **IBM Data Analyst** Professional Certificate
 - 🎓 **Cisco** — Data Analytics Essentials
+
+</td>
+<td width="50%" valign="top">
+
 - 🎓 **EraaSoft Academy** — Data Analysis Track
 - 🎓 **CCNA** · **MOS** (Microsoft Office Specialist)
-- 🏫 **B.Sc. Computers & Information (Information Technology)** — Beni Suef University
+- 🏫 **B.Sc. Computers & Information (IT)** — Beni Suef University
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -191,27 +331,17 @@ I believe great data education should be available in Arabic, for free. Through 
 
 <div align="center">
 
-<a href="https://belalfarrag95.github.io/">
-  <img src="https://img.shields.io/badge/🌐_Portfolio-belalfarrag95.github.io-0A1F44?style=for-the-badge" alt="Portfolio" />
-</a>
-<a href="https://www.linkedin.com/in/belal-farrag-b976b01a4">
-  <img src="https://img.shields.io/badge/LinkedIn-Belal_Farrag-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="mailto:belalfarrag95@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-belalfarrag95@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-</a>
-<a href="https://wa.me/966563020230">
-  <img src="https://img.shields.io/badge/WhatsApp-+966_56_302_0230-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp +966 56 302 0230" />
-</a>
-
-</div>
+**Open to Data Analyst / BI roles in Saudi Arabia, UAE & remote — and to freelance dashboard projects.**
 
 <br/>
 
-<div align="center">
+<a href="https://belalfarrag95.github.io/"><img src="https://img.shields.io/badge/🌐_Portfolio-belalfarrag95.github.io-0A1F44?style=for-the-badge" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/belal-farrag-b976b01a4"><img src="https://img.shields.io/badge/LinkedIn-Belal_Farrag-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:belalfarrag95@gmail.com"><img src="https://img.shields.io/badge/Gmail-belalfarrag95@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+<a href="https://wa.me/966563020230"><img src="https://img.shields.io/badge/WhatsApp-+966_56_302_0230-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
 
-**Open to Data Analyst / BI roles in Saudi Arabia, UAE & remote — and to freelance dashboard projects.**
+<br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:123B7A,100:0A1F44&height=110&section=footer&text=Let's%20turn%20data%20into%20decisions!&fontSize=22&fontColor=F2C811&animation=fadeIn" alt="Let's turn data into decisions" width="100%" />
+<img src="assets/footer.svg" alt="Let's turn data into decisions" width="100%" />
 
 </div>
